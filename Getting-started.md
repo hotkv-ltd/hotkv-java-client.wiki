@@ -21,7 +21,7 @@ mvn -B package
 ```java
 import com.hotkv.HotKV;
 
-try (HotKV client = HotKV.create("hotkv://localhost:6399")) {
+try (HotKV client = HotKV.create("hotkv://localhost:6379")) {
     client.set("greeting", "hello, HotKV");
     System.out.println(client.get("greeting"));
 
